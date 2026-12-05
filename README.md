@@ -1,3 +1,5 @@
+![NELD-128 animation at 0.0201 Hz and 0.0509 Hz, showing total edge flow, gradient flow, and harmonic circulation](assets/readme/neld-normal-modes.gif)
+
 # Network Hodge Analysis of Brain Activity
 
 **MATLAB tools for decomposing network flows and characterizing cycles with the Hodge Laplacian.**
